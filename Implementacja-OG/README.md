@@ -1,6 +1,6 @@
 # Shannon: entropia wejścia i bezpieczeństwo haseł
 
-**Jupyter:** [`shannon.ipynb`](shannon.ipynb) · **Prezentacja:** [`PowerPoint`](Shannon_entropia_wejscia.pptx) · [`PDF`](Shannon_entropia_wejscia.pdf)
+**Opis projektu:** [`Opis_projektu_OG.pdf`](Opis_projektu_OG.pdf) · **Jupyter:** [`shannon.ipynb`](shannon.ipynb) · **Prezentacja:** [`PowerPoint`](Shannon_entropia_wejscia.pptx) · [`PDF`](Shannon_entropia_wejscia.pdf)
 
 Notebook zawiera kod, wyniki, wykresy i krótkie demo. Bada trzy odrębne pytania:
 
